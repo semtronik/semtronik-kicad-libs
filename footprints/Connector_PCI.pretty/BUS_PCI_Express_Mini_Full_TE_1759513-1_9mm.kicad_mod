@@ -751,7 +751,7 @@
 		(uuid "2d3f77a7-04ad-4155-8243-a90cf924acdb")
 	)
 	(embedded_fonts no)
-	(model "${KICAD9_3DMODEL_DIR}/Connector_PCI.3dshapes/c-1759513-1-g-3d.stp"
+	(model "${SEMTRONIK_KICAD_LIBS}/3dmodels/Connector_PCI.3dshapes/c-1759513-1-g-3d.stp"
 		(offset
 			(xyz 0 4.5 4.5)
 		)

@@ -215,7 +215,7 @@
 		(uuid "c892a571-571a-4ddc-885f-8baa56c48f63")
 	)
 	(embedded_fonts no)
-	(model "${KICAD10_3DMODEL_DIR}/LED_SMD.3dshapes/KA-4040.stp"
+	(model "${SEMTRONIK_KICAD_LIBS}/3dmodels/LED_SMD.3dshapes/KA-4040.stp"
 		(offset
 			(xyz 0 -1.8 2.1)
 		)

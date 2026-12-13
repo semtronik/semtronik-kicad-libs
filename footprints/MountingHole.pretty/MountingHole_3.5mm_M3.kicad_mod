@@ -9,7 +9,7 @@
 		(at 0 -4.2 0)
 		(layer "F.SilkS")
 		(hide yes)
-		(uuid "4441ea2f-ed43-4276-8cba-44f22b8ef4f3")
+		(uuid "39ec49d1-440f-4e83-9efd-f4760008ab01")
 		(effects
 			(font
 				(size 1 1)
@@ -20,7 +20,7 @@
 	(property "Value" "MountingHole_3.5mm_M3"
 		(at 0 4.2 0)
 		(layer "F.Fab")
-		(uuid "56df0b58-8bf0-42ac-af4f-dfe2b545257b")
+		(uuid "350934c4-a9b2-4b79-8ae0-3826a21976d7")
 		(effects
 			(font
 				(size 1 1)
@@ -33,7 +33,7 @@
 		(unlocked yes)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "e661a741-c35a-4668-a2d3-36ea8390e20d")
+		(uuid "f1e91004-51a0-4594-93fe-380d0243f394")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -46,7 +46,7 @@
 		(unlocked yes)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "b0f07a8c-d7a8-4622-9cf3-a757ef5d325e")
+		(uuid "7cb0db79-a851-409f-8bb0-75b7ad1a64b7")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -65,7 +65,7 @@
 		)
 		(fill no)
 		(layer "Cmts.User")
-		(uuid "11daf84d-6f95-4de8-ae2b-8eea42ff5614")
+		(uuid "c3deb731-9104-4036-ac37-631eca20406a")
 	)
 	(fp_circle
 		(center 0 0)
@@ -76,12 +76,23 @@
 		)
 		(fill no)
 		(layer "F.CrtYd")
-		(uuid "2bf54902-a45b-4de5-b452-965774c6b3c5")
+		(uuid "c9212b35-32d5-4ef9-a5c6-5eacebadbcb7")
+	)
+	(fp_circle
+		(center 0 0)
+		(end 1.15 1.35)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "5c33bad5-e952-44ae-b684-ad98af2f2eed")
 	)
 	(fp_text user "${REFERENCE}"
 		(at 0 0 0)
 		(layer "F.Fab")
-		(uuid "8f8d61f3-67af-4ad5-bea3-9a9cba5a3526")
+		(uuid "8c98abe6-b1af-4da0-9e8f-883cfcb718a4")
 		(effects
 			(font
 				(size 1 1)
@@ -94,7 +105,7 @@
 		(size 3.5 3.5)
 		(drill 3.5)
 		(layers "*.Cu" "*.Mask")
-		(uuid "432f9e03-e209-47aa-a30c-ac572f46306d")
+		(uuid "5f029095-af38-4907-8d5a-a5a00495d913")
 	)
 	(embedded_fonts no)
 )

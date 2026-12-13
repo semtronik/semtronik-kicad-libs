@@ -577,7 +577,7 @@
 		(uuid "a378f09a-8a49-4bd6-b474-02008ddc3eb6")
 	)
 	(embedded_fonts no)
-	(model "${KICAD9_3DMODEL_DIR}/TerminalBlock_CUI.3dshapes/TBLH10-350-08BK.step"
+	(model "${SEMTRONIK_KICAD_LIBS}/3dmodels/TerminalBlock_CUI.3dshapes/TBLH10-350-08BK.step"
 		(offset
 			(xyz 0.8 1.6 4.1)
 		)

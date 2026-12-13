@@ -199,7 +199,7 @@
 		(uuid "7c02ef08-e147-46f6-b345-bbf0c498d546")
 	)
 	(embedded_fonts no)
-	(model "${KICAD10_3DMODEL_DIR}/Button_Switch_SMD.3dshapes/EVQ-PUC02K.stp"
+	(model "${SEMTRONIK_KICAD_LIBS}/3dmodels/Button_Switch_SMD.3dshapes/EVQ-PUC02K.stp"
 		(offset
 			(xyz 0 0.5 0)
 		)

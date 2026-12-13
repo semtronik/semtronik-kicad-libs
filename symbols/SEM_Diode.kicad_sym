@@ -1204,8 +1204,8 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
-			(at 0 0 0)
+		(property "Datasheet" "https://www.nexperia.com/product/PMEG3020EP"
+			(at -0.254 -10.668 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)

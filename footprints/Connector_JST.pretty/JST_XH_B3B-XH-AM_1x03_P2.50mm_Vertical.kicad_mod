@@ -439,7 +439,7 @@
 		(uuid "e42d160f-8186-47fb-89f4-edcdcb5b179d")
 	)
 	(embedded_fonts no)
-	(model "${KICAD10_3DMODEL_DIR}/Connector_JST.3dshapes/JST_XH_B3B-XH-A_1x03_P2.50mm_Vertical.step"
+	(model "${SEMTRONIK_KICAD_LIBS}/3dmodels/Connector_JST.3dshapes/JST_XH_B3B-XH-A_1x03_P2.50mm_Vertical.step"
 		(offset
 			(xyz 0 0 0)
 		)

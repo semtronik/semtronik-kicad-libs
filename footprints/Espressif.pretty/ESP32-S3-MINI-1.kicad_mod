@@ -767,7 +767,7 @@
 		)
 	)
 	(embedded_fonts no)
-	(model "${KICAD9_3DMODEL_DIR}/espressif.3dshapes/ESP32-S3-MINI-1.STEP"
+	(model "${SEMTRONIK_KICAD_LIBS}/3dmodels/espressif.3dshapes/ESP32-S3-MINI-1.STEP"
 		(offset
 			(xyz -7.7 -7.7 0)
 		)

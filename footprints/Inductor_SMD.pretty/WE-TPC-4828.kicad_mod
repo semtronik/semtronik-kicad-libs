@@ -157,7 +157,7 @@
 		(uuid "9e79155e-fb2d-4cc6-8cad-75df4fdd6a82")
 	)
 	(embedded_fonts no)
-	(model "${KICAD10_3DMODEL_DIR}/Inductor_SMD.3dshapes/WE-TPC-4828.stp"
+	(model "${SEMTRONIK_KICAD_LIBS}/3dmodels/Inductor_SMD.3dshapes/WE-TPC-4828.stp"
 		(offset
 			(xyz 0 0 2.8)
 		)

@@ -219,7 +219,7 @@
 		(uuid "6627a2b5-2e00-4b37-aab2-364d9b93846f")
 	)
 	(embedded_fonts no)
-	(model "${KICAD10_3DMODEL_DIR}/Regulator.3dshapes/SPU03L-05.stp"
+	(model "${SEMTRONIK_KICAD_LIBS}/3dmodels/Regulator.3dshapes/SPU03L-05.stp"
 		(offset
 			(xyz 0 0 0)
 		)

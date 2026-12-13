@@ -272,7 +272,7 @@
 		(uuid "4f5bf8d7-fa0a-4818-843c-3546b5c0c085")
 	)
 	(embedded_fonts no)
-	(model "${KICAD10_3DMODEL_DIR}/Connector_USB.3dshapes/USB_C_Receptacle_GCT_USB4105-xx-A_16P_TopMnt_Horizontal.step"
+	(model "${SEMTRONIK_KICAD_LIBS}/3dmodels/Connector_USB.3dshapes/USB_C_Receptacle_GCT_USB4105-xx-A_16P_TopMnt_Horizontal.step"
 		(offset
 			(xyz 0 0 0)
 		)

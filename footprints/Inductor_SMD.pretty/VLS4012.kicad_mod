@@ -169,7 +169,7 @@
 		(uuid "0106f906-87c3-4539-a16f-97f7fdc0ad19")
 	)
 	(embedded_fonts no)
-	(model "${KICAD9_3DMODEL_DIR}/Inductor_SMD.3dshapes/VLS4012HBX.STEP"
+	(model "${SEMTRONIK_KICAD_LIBS}/3dmodels/Inductor_SMD.3dshapes/VLS4012HBX.STEP"
 		(offset
 			(xyz 0 0 0)
 		)

@@ -161,7 +161,7 @@
 		(uuid "9774dcc9-5357-4a7d-8e93-370dc1237420")
 	)
 	(embedded_fonts no)
-	(model "${KICAD9_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_1206_3216Metric.step"
+	(model "${SEMTRONIK_KICAD_LIBS}/3dmodels/Capacitor_SMD.3dshapes/C_1206_3216Metric.step"
 		(offset
 			(xyz 0 0 0)
 		)

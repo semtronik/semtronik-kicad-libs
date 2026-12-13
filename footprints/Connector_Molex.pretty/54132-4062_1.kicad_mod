@@ -367,7 +367,7 @@
 		(uuid "8b1495af-9276-414a-af1f-8973c5cb9080")
 	)
 	(embedded_fonts no)
-	(model "${KICAD10_3DMODEL_DIR}/Connector_Molex/54132-4062.stp"
+	(model "${SEMTRONIK_KICAD_LIBS}/3dmodels/Connector_Molex.3dshapes/54132-4062.stp"
 		(offset
 			(xyz 0 2.5 0.05)
 		)

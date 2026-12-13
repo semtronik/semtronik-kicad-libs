@@ -322,7 +322,7 @@
 		(uuid "60f6e4eb-65cd-4221-9405-277a65f93414")
 	)
 	(embedded_fonts no)
-	(model "${KICAD9_3DMODEL_DIR}/RF_Lora.3dshapes/LoRa-E5-HF_3D_File.stp"
+	(model "${SEMTRONIK_KICAD_LIBS}/3dmodels/RF_Lora.3dshapes/LoRa-E5-HF_3D_File.stp"
 		(offset
 			(xyz 0 0 2.5)
 		)

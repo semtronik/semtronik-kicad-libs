@@ -258,7 +258,7 @@
 		(uuid "a4ce1e99-70fa-4be2-86f8-eee77c17a1fd")
 	)
 	(embedded_fonts no)
-	(model "${KICAD10_3DMODEL_DIR}/Package_DFN_QFN.3dshapes/TDFN-8-1EP_2x2mm_P0.5mm_EP0.8x1.2mm.stp"
+	(model "${SEMTRONIK_KICAD_LIBS}/3dmodels/Package_DFN_QFN.3dshapes/TDFN-8-1EP_2x2mm_P0.5mm_EP0.8x1.2mm.stp"
 		(offset
 			(xyz 0 0 0)
 		)

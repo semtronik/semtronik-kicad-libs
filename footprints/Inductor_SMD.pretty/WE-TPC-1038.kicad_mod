@@ -8,7 +8,7 @@
 		(unlocked yes)
 		(layer "F.SilkS")
 		(hide yes)
-		(uuid "d3ee492b-a07f-41e8-bda8-a7a1151e402e")
+		(uuid "cd5819f3-e457-4de0-98d0-7b97e0065158")
 		(effects
 			(font
 				(size 0.92 0.92)
@@ -18,10 +18,10 @@
 		)
 	)
 	(property "Value" "WE-TPC-1038"
-		(at -2.2225 0 0)
+		(at -1.5 2 0)
 		(unlocked yes)
 		(layer "F.Fab")
-		(uuid "3b946eaa-1be1-41cf-b90d-a14e120b2fec")
+		(uuid "01203e8a-50d3-4359-9506-d243be55ba76")
 		(effects
 			(font
 				(size 0.373888 0.373888)
@@ -34,7 +34,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "82afeef7-bebb-468a-a33c-b8324d9d7fbc")
+		(uuid "df43fb3a-3ff0-4a4f-8233-3a48fadabbb1")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -46,7 +46,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "54c12066-e233-435e-82a3-a6b62cd63280")
+		(uuid "0d076785-2439-4458-aef4-589f54abc24f")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -66,7 +66,29 @@
 		)
 		(fill no)
 		(layer "F.CrtYd")
-		(uuid "c994efc9-2c9e-45db-ae78-b704a50bdac4")
+		(uuid "bb606065-640d-4156-b2d1-48db298025b6")
+	)
+	(fp_circle
+		(center 0 0)
+		(end 3.5 4)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "3940b9e0-20b0-405f-ab4d-7dab2936cbf8")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(uuid "24d81b75-ed7a-42a4-9a06-d6c309b112e2")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.254)
+			)
+		)
 	)
 	(pad "1" smd rect
 		(at 0 -4.60375 90)
@@ -75,7 +97,7 @@
 		(solder_mask_margin 0)
 		(solder_paste_margin 0)
 		(thermal_bridge_angle 0)
-		(uuid "2050df86-f230-42b6-a57c-ddd5acd1324e")
+		(uuid "717c92bf-2d33-4f98-b91a-fdebb5dc1317")
 	)
 	(pad "2" smd rect
 		(at 0 4.60375 90)
@@ -84,10 +106,10 @@
 		(solder_mask_margin 0)
 		(solder_paste_margin 0)
 		(thermal_bridge_angle 0)
-		(uuid "4d16a73d-3ee3-47b7-a1f9-fc262cc3c82a")
+		(uuid "5b60226b-e26b-4791-98b0-42f712019b71")
 	)
 	(embedded_fonts no)
-	(model "${KICAD10_3DMODEL_DIR}/Inductor_SMD.3dshapes/744066220.stp"
+	(model "${SEMTRONIK_KICAD_LIBS}/3dmodels/Inductor_SMD.3dshapes/744066220.stp"
 		(offset
 			(xyz 0 0 3.8)
 		)

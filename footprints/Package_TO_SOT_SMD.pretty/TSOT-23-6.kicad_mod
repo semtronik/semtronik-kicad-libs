@@ -220,7 +220,7 @@
 		(roundrect_rratio 0.25)
 		(uuid "62996286-08f7-4100-9133-76aa0ac06fc8")
 	)
-	(model "${KICAD8_3DMODEL_DIR}/Package_TO_SOT_SMD.3dshapes/TSOT-23-6.wrl"
+	(model "${SEMTRONIK_KICAD_LIBS}/3dmodels/Package_TO_SOT_SMD.3dshapes/TSOT-23-6.step"
 		(offset
 			(xyz 0 0 0)
 		)

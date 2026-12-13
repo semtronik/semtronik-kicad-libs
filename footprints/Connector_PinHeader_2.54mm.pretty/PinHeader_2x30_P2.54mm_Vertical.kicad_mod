@@ -725,7 +725,7 @@
 		(remove_unused_layers no)
 		(uuid "27188d88-e899-4f2d-b120-82b57dfb0b5d")
 	)
-	(model "${KICAD8_3DMODEL_DIR}/Connector_PinHeader_2.54mm.3dshapes/PinHeader_2x30_P2.54mm_Vertical.wrl"
+	(model "${SEMTRONIK_KICAD_LIBS}/3dmodels/Connector_PinHeader_2.54mm.3dshapes/PinHeader_2x30_P2.54mm_Vertical.step"
 		(offset
 			(xyz 0 0 0)
 		)

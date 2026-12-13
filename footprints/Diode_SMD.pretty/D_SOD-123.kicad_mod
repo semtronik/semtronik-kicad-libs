@@ -260,7 +260,7 @@
 		(uuid "37b9aed8-da22-4c76-b17a-79acae0c870d")
 	)
 	(embedded_fonts no)
-	(model "${KICAD10_3DMODEL_DIR}/Diode_SMD.3dshapes/D_SOD-123.step"
+	(model "${SEMTRONIK_KICAD_LIBS}/3dmodels/Diode_SMD.3dshapes/D_SOD-123.step"
 		(offset
 			(xyz 0 0 0)
 		)

@@ -231,7 +231,7 @@
 		(uuid "dd9eecb5-87cb-42a6-baae-af0c098b27ff")
 	)
 	(embedded_fonts no)
-	(model "${KICAD9_3DMODEL_DIR}/LED_SMD.3dshapes/LED_0603_Side_Wurth_155060xx75300.stp"
+	(model "${SEMTRONIK_KICAD_LIBS}/3dmodels/LED_SMD.3dshapes/LED_0603_Side_Wurth_155060xx75300.stp"
 		(offset
 			(xyz 0 -0.3 0.4)
 		)

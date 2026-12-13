@@ -280,7 +280,7 @@
 		(uuid "a38e1b25-638f-42e8-9a05-a1176310e053")
 	)
 	(embedded_fonts no)
-	(model "${KICAD9_3DMODEL_DIR}/Package_SO.3dshapes/SOIC-16_3.9x9.9mm_P1.27mm.step"
+	(model "${SEMTRONIK_KICAD_LIBS}/3dmodels/Package_SO.3dshapes/SOIC-16_3.9x9.9mm_P1.27mm.step"
 		(offset
 			(xyz 0 0 0)
 		)

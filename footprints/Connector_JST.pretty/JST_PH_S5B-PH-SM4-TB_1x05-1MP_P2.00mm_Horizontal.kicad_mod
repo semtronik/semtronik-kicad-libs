@@ -267,7 +267,7 @@
 		(uuid "83358ed0-e079-48a7-bd2e-706489b7e121")
 	)
 	(embedded_fonts no)
-	(model "${KICAD9_3DMODEL_DIR}/Connector_JST.3dshapes/S5B-PH-SM4-TB(LF)(SN).STEP"
+	(model "${SEMTRONIK_KICAD_LIBS}/3dmodels/Connector_JST.3dshapes/S5B-PH-SM4-TB(LF)(SN).STEP"
 		(offset
 			(xyz 0 0 0)
 		)

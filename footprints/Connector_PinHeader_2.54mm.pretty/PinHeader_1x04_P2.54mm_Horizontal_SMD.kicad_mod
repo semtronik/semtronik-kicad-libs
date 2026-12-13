@@ -451,7 +451,7 @@
 		(uuid "92dddc00-5abc-46bc-9aa4-648d87748c8b")
 	)
 	(embedded_fonts no)
-	(model "${KICAD9_3DMODEL_DIR}/Connector_PinHeader_2.54mm.3dshapes/M20-8900405.stp"
+	(model "${SEMTRONIK_KICAD_LIBS}/3dmodels/Connector_PinHeader_2.54mm.3dshapes/M20-8900405.stp"
 		(offset
 			(xyz 0.9 -6.35 1.5)
 		)

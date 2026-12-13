@@ -440,7 +440,7 @@
 		(uuid "a3526168-dedc-4f41-a079-c60847837319")
 	)
 	(embedded_fonts no)
-	(model "${KICAD9_3DMODEL_DIR}/Package_DFN_QFN.3dshapes/BQ24074RGTR.stp"
+	(model "${SEMTRONIK_KICAD_LIBS}/3dmodels/Package_DFN_QFN.3dshapes/BQ24074RGTR.stp"
 		(offset
 			(xyz 0 0 0)
 		)

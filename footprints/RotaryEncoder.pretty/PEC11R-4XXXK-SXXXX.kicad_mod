@@ -172,7 +172,7 @@
 		(uuid "a0a64871-6468-496a-92f5-e7240bc35831")
 	)
 	(embedded_fonts no)
-	(model "${KICAD10_3DMODEL_DIR}/RotaryEncoder/PEC11R-4215K-S0024.stp"
+	(model "${SEMTRONIK_KICAD_LIBS}/3dmodels/RotaryEncoder.3dshapes/PEC11R-4215K-S0024.stp"
 		(offset
 			(xyz 0 0 5.5)
 		)

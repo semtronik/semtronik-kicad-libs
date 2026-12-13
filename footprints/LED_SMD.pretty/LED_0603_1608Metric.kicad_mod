@@ -200,7 +200,7 @@
 		(uuid "336c59cf-310a-487f-8007-be3b7cc98df0")
 	)
 	(embedded_fonts no)
-	(model "${KICAD10_3DMODEL_DIR}/LED_SMD.3dshapes/LED_0603_1608Metric.step"
+	(model "${SEMTRONIK_KICAD_LIBS}/3dmodels/LED_SMD.3dshapes/LED_0603_1608Metric.step"
 		(offset
 			(xyz 0 0 0)
 		)

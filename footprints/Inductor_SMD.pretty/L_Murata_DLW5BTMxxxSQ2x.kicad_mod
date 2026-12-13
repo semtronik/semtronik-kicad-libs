@@ -234,7 +234,7 @@
 		(uuid "566e12e6-3323-49e2-9511-5c882ef67723")
 	)
 	(embedded_fonts no)
-	(model "${KICAD9_3DMODEL_DIR}/Inductor_SMD.3dshapes/DLW5BTM142TQ2L.STEP"
+	(model "${SEMTRONIK_KICAD_LIBS}/3dmodels/Inductor_SMD.3dshapes/DLW5BTM142TQ2L.STEP"
 		(offset
 			(xyz 0 0 0)
 		)

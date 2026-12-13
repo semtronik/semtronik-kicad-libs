@@ -181,7 +181,7 @@
 		(uuid "076892c6-44da-483f-a4bd-166d2957e9f7")
 	)
 	(embedded_fonts no)
-	(model "${KICAD10_3DMODEL_DIR}/Button_Switch_SMD.3dshapes/KMR231NG_LFS.stp"
+	(model "${SEMTRONIK_KICAD_LIBS}/3dmodels/Button_Switch_SMD.3dshapes/KMR231NG_LFS.stp"
 		(offset
 			(xyz 0 0 0)
 		)

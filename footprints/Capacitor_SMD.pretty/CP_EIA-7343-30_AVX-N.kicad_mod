@@ -201,7 +201,7 @@
 		(uuid "4ffd3b1b-d0df-49f9-b4ed-c0017d6a9826")
 	)
 	(embedded_fonts no)
-	(model "${KICAD9_3DMODEL_DIR}/Capacitor_SMD.3dshapes/CP_EIA-7343-30_AVX-N.step"
+	(model "${SEMTRONIK_KICAD_LIBS}/3dmodels/Capacitor_SMD.3dshapes/CP_EIA-7343-30_AVX-N.step"
 		(offset
 			(xyz 0 0 0)
 		)

@@ -226,18 +226,7 @@
 		(layers "F.Cu" "F.Paste" "F.Mask")
 		(uuid "20b610ca-e8eb-4e8a-b516-0b99be17bc7b")
 	)
-	(model "1771088.stp"
-		(offset
-			(xyz -10.24999985 -10.23999962 0.1199999955)
-		)
-		(scale
-			(xyz 1 1 1)
-		)
-		(rotate
-			(xyz 0 0 0)
-		)
-	)
-	(model "${KICAD8_3DMODEL_DIR}/TerminalBlock_Phoenix.3dshapes/pxc_1771088_00_PTSM-0-5-8-2-5-H-SMD-R44_3D.stp"
+	(model "${SEMTRONIK_KICAD_LIBS}/3dmodels/TerminalBlock_Phoenix.3dshapes/pxc_1771088_00_PTSM-0-5-8-2-5-H-SMD-R44_3D.stp"
 		(offset
 			(xyz -10.2 -5.9 0.1)
 		)

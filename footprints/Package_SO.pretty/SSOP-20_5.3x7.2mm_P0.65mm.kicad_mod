@@ -306,7 +306,7 @@
 		(uuid "b2d0029b-6d01-426e-b67e-7a8ba17c6e60")
 	)
 	(embedded_fonts no)
-	(model "${KICAD10_3DMODEL_DIR}/Package_SO.3dshapes/SSOP-20_5.3x7.2mm_P0.65mm.step"
+	(model "${SEMTRONIK_KICAD_LIBS}/3dmodels/Package_SO.3dshapes/SSOP-20_5.3x7.2mm_P0.65mm.step"
 		(offset
 			(xyz 0 0 0)
 		)

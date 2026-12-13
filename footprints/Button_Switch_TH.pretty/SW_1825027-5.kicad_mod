@@ -208,7 +208,7 @@
 		(uuid "7fddee23-3189-46d4-b37e-4fb3285588ad")
 	)
 	(embedded_fonts no)
-	(model "${KICAD9_3DMODEL_DIR}/Button_Switch_TH.3dshapes/1825027-5.stp"
+	(model "${SEMTRONIK_KICAD_LIBS}/3dmodels/Button_Switch_TH.3dshapes/1825027-5.stp"
 		(offset
 			(xyz 0 -2.6 4)
 		)

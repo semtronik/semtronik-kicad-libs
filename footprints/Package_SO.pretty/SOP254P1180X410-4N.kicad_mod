@@ -191,7 +191,7 @@
 		(uuid "9a8b9712-898d-4170-b74b-cea28c32ba6c")
 	)
 	(embedded_fonts no)
-	(model "${KICAD10_3DMODEL_DIR}/Package_SO.3dshapes/DPC817L-A-TR.stp"
+	(model "${SEMTRONIK_KICAD_LIBS}/3dmodels/Package_SO.3dshapes/DPC817L-A-TR.stp"
 		(offset
 			(xyz 0 0 0)
 		)

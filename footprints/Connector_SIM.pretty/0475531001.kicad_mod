@@ -262,7 +262,7 @@
 		(uuid "70efb70d-c687-414b-a463-dfa5f8be8168")
 	)
 	(embedded_fonts no)
-	(model "${KICAD9_3DMODEL_DIR}/Connector_SIM.3dshapes/475531001.stp"
+	(model "${SEMTRONIK_KICAD_LIBS}/3dmodels/Connector_SIM.3dshapes/475531001.stp"
 		(offset
 			(xyz 2 35.5 0)
 		)

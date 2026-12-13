@@ -1008,7 +1008,7 @@
 		)
 	)
 	(embedded_fonts no)
-	(model "${KICAD9_3DMODEL_DIR}/RF_Cellular.3dshapes/SIM7070G.step"
+	(model "${SEMTRONIK_KICAD_LIBS}/3dmodels/RF_Cellular.3dshapes/SIM7070G.step"
 		(offset
 			(xyz 0 0 0)
 		)

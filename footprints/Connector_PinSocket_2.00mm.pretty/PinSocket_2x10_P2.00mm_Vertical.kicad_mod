@@ -348,7 +348,7 @@
 		(remove_unused_layers no)
 		(uuid "828662d6-8cc5-4387-8595-3afb1888fcac")
 	)
-	(model "${KICAD8_3DMODEL_DIR}/Connector_PinSocket_2.00mm.3dshapes/62002021821 (rev1).stp"
+	(model "${SEMTRONIK_KICAD_LIBS}/3dmodels/Connector_PinSocket_2.00mm.3dshapes/62002021821 (rev1).stp"
 		(offset
 			(xyz -1 -9 2.1)
 		)

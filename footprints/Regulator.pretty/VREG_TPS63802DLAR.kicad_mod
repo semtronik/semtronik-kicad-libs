@@ -608,7 +608,7 @@
 		(uuid "ca5a4bf5-3cc7-469d-9ce4-15215c5646b8")
 	)
 	(embedded_fonts no)
-	(model "${KICAD9_3DMODEL_DIR}/Regulator.3dshapes/TPS63802DLAR.step"
+	(model "${SEMTRONIK_KICAD_LIBS}/3dmodels/Regulator.3dshapes/TPS63802DLAR.step"
 		(offset
 			(xyz 0 0 0)
 		)

@@ -492,7 +492,7 @@
 		(uuid "ab9e8273-0157-40e4-b535-d237450885ad")
 	)
 	(embedded_fonts no)
-	(model "${KICAD10_3DMODEL_DIR}/Package_SO.3dshapes/TSOP-II-54_22.2x10.16mm_P0.8mm.step"
+	(model "${SEMTRONIK_KICAD_LIBS}/3dmodels/Package_SO.3dshapes/TSOP-II-54_22.2x10.16mm_P0.8mm.step"
 		(offset
 			(xyz 0 0 0)
 		)

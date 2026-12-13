@@ -199,7 +199,7 @@
 		(uuid "03ab8546-cf3b-4730-9115-c43cdcce7486")
 	)
 	(embedded_fonts no)
-	(model "${KICAD10_3DMODEL_DIR}/Crystal.3dshapes/ABM3-12.000MHZ-D2Y-T.stp"
+	(model "${SEMTRONIK_KICAD_LIBS}/3dmodels/Crystal.3dshapes/ABM3-12.000MHZ-D2Y-T.stp"
 		(offset
 			(xyz 0 0 0.2)
 		)

@@ -228,7 +228,7 @@
 		(uuid "d077c24e-1d71-4ddc-a445-4409083bf23a")
 	)
 	(embedded_fonts no)
-	(model "${KICAD10_3DMODEL_DIR}/RF_Lora.3dshapes/Wio-SX1262.stp"
+	(model "${SEMTRONIK_KICAD_LIBS}/3dmodels/RF_Lora.3dshapes/Wio-SX1262.stp"
 		(offset
 			(xyz -5.8 5.7 0.8)
 		)

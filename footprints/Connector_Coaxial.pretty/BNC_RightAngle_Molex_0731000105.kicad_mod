@@ -239,7 +239,7 @@
 		(uuid "5687f84c-94e3-4310-a1d4-9b43955c07d7")
 	)
 	(embedded_fonts no)
-	(model "${KICAD9_3DMODEL_DIR}/Connector_Coaxial.3dshapes/0731000105.stp"
+	(model "${SEMTRONIK_KICAD_LIBS}/3dmodels/Connector_Coaxial.3dshapes/0731000105.stp"
 		(offset
 			(xyz 0 -12.6 3.1)
 		)

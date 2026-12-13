@@ -248,7 +248,7 @@
 		(uuid "e4447ebc-541b-4975-a917-0f541cc17de7")
 	)
 	(embedded_fonts no)
-	(model "${KICAD8_3DMODEL_DIR}/Converter_DCDC.3dshapes/Converter_DCDC_TRACO_TMA-05xxS_12xxS_Single_THT.wrl"
+	(model "${SEMTRONIK_KICAD_LIBS}/3dmodels/Converter_DCDC.3dshapes/Converter_DCDC_TRACO_TMA-05xxS_12xxS_Single_THT.wrl"
 		(offset
 			(xyz 0 0 0)
 		)

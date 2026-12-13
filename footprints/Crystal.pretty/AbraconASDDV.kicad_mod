@@ -211,7 +211,7 @@
 		(uuid "4aaf1725-12df-4659-bb44-eb77fe91013e")
 	)
 	(embedded_fonts no)
-	(model "${KICAD10_3DMODEL_DIR}/Crystal.3dshapes/ASDDV-50.000MHZ-LR-T.stp"
+	(model "${SEMTRONIK_KICAD_LIBS}/3dmodels/Crystal.3dshapes/ASDDV-50.000MHZ-LR-T.stp"
 		(offset
 			(xyz 0 0 0)
 		)

@@ -210,7 +210,7 @@
 		(uuid "2d35237d-2eca-4b8c-ba16-2127663db16a")
 	)
 	(embedded_fonts no)
-	(model "${KICAD10_3DMODEL_DIR}/Package_TO_SOT_SMD.3dshapes/SOT-23-6.step"
+	(model "${SEMTRONIK_KICAD_LIBS}/3dmodels/Package_TO_SOT_SMD.3dshapes/SOT-23-6.step"
 		(offset
 			(xyz 0 0 0)
 		)

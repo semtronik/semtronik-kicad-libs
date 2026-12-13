@@ -205,7 +205,7 @@
 		(uuid "445e5c87-feb4-4061-bf65-e60c0d79dffa")
 	)
 	(embedded_fonts no)
-	(model "${KICAD10_3DMODEL_DIR}/Mechanical/9774070151R.stp"
+	(model "${SEMTRONIK_KICAD_LIBS}/3dmodels/Mechanical.3dshapes/9774070151R.stp"
 		(offset
 			(xyz 0 0 0)
 		)

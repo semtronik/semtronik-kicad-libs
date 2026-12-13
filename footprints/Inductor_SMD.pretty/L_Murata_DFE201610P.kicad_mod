@@ -159,7 +159,7 @@
 		(uuid "e5226b00-e72d-42c7-b5c5-78a214482989")
 	)
 	(embedded_fonts no)
-	(model "${KICAD9_3DMODEL_DIR}/Inductor_SMD.3dshapes/L_Murata_DFE201610P.wrl"
+	(model "${SEMTRONIK_KICAD_LIBS}/3dmodels/Inductor_SMD.3dshapes/L_Murata_DFE201610P.step"
 		(offset
 			(xyz 0 0 0)
 		)
@@ -168,17 +168,6 @@
 		)
 		(rotate
 			(xyz 0 0 0)
-		)
-	)
-	(model "${KICAD9_3DMODEL_DIR}/Inductor_SMD.3dshapes/DFE201612E-R47M_P2.step"
-		(offset
-			(xyz 0 -0.6 0)
-		)
-		(scale
-			(xyz 1 1 1)
-		)
-		(rotate
-			(xyz -0 -0 -0)
 		)
 	)
 )

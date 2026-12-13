@@ -391,7 +391,7 @@
 		(uuid "71eab4a8-4306-427f-bb3b-4ee84e65febb")
 	)
 	(embedded_fonts no)
-	(model "${KICAD10_3DMODEL_DIR}/Package_DFN_QFN.3dshapes/TPS75003RHLT.stp"
+	(model "${SEMTRONIK_KICAD_LIBS}/3dmodels/Package_DFN_QFN.3dshapes/TPS75003RHLT.stp"
 		(offset
 			(xyz 0 0 0)
 		)

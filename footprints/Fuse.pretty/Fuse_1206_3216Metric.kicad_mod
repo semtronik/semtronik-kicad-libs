@@ -162,7 +162,7 @@
 		(uuid "fd879441-f636-45a1-9ab5-f922a6b4fba2")
 	)
 	(embedded_fonts no)
-	(model "${KICAD8_3DMODEL_DIR}/Fuse.3dshapes/Fuse_1206_3216Metric.step"
+	(model "${SEMTRONIK_KICAD_LIBS}/3dmodels/Fuse.3dshapes/Fuse_1206_3216Metric.step"
 		(offset
 			(xyz 0 0 0)
 		)

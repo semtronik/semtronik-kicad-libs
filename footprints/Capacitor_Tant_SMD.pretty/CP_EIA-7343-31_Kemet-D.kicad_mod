@@ -199,7 +199,7 @@
 		(uuid "ed55e9d4-d5a3-4ff5-8dac-54d3653cd0c4")
 	)
 	(embedded_fonts no)
-	(model "${KICAD8_3DMODEL_DIR}/Capacitor_Tantalum_SMD.3dshapes/CP_EIA-7343-31_Kemet-D.wrl"
+	(model "${SEMTRONIK_KICAD_LIBS}/3dmodels/Capacitor_Tantalum_SMD.3dshapes/CP_EIA-7343-31_Kemet-D.step"
 		(offset
 			(xyz 0 0 0)
 		)

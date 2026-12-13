@@ -307,7 +307,7 @@
 		(solder_mask_margin 0.102)
 		(uuid "e1135147-661f-46c8-841a-8d01604da570")
 	)
-	(model "${KICAD8_3DMODEL_DIR}/TerminalBlock_CUI.3dshapes/TBLH10-350-03BK.step"
+	(model "${SEMTRONIK_KICAD_LIBS}/3dmodels/TerminalBlock_CUI.3dshapes/TBLH10-350-03BK.step"
 		(offset
 			(xyz 0.8 1.6 4.2)
 		)

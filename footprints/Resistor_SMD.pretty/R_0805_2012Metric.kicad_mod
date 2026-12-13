@@ -161,7 +161,7 @@
 		(uuid "1ad1544b-7ba3-4927-93fd-ab9c0a8dba06")
 	)
 	(embedded_fonts no)
-	(model "${KICAD9_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0805_2012Metric.step"
+	(model "${SEMTRONIK_KICAD_LIBS}/3dmodels/Resistor_SMD.3dshapes/R_0805_2012Metric.step"
 		(offset
 			(xyz 0 0 0)
 		)
