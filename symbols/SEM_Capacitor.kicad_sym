@@ -2806,7 +2806,7 @@
 				)
 			)
 		)
-		(property "Manufacturer PN" "CL21A226MPQNNNE"
+		(property "Manufacturer PN" "CL21A226MAQNNNE"
 			(at 0 -18.288 0)
 			(show_name no)
 			(do_not_autoplace no)
