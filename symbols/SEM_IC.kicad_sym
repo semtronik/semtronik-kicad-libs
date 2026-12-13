@@ -86,6 +86,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C54313"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "ki_keywords" "USB Charger"
 			(at 0 0 0)
 			(show_name no)
@@ -521,6 +532,17 @@
 				(justify left top)
 			)
 		)
+		(property "LCSC" "C236266"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(symbol "CAT4104V-GT3_1_1"
 			(rectangle
 				(start -10.16 6.35)
@@ -765,6 +787,17 @@
 					(size 1.27 1.27)
 				)
 				(justify left top)
+			)
+		)
+		(property "LCSC" "C2682616"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(symbol "MAX17048G+_1_1"
@@ -2004,6 +2037,17 @@
 			)
 		)
 		(property "Manufacturer PN" "PCF8563T/5,518"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C7440"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
