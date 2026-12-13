@@ -30,7 +30,7 @@
 				(justify left top)
 			)
 		)
-		(property "Footprint" "Package_SO:SSOP-20_5.3x7.2mm_P0.65mm"
+		(property "Footprint" "SEM_Package_SO:SSOP-20_5.3x7.2mm_P0.65mm"
 			(at 29.21 -94.92 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -490,7 +490,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Footprint" "Package_QFP:LQFP-48_7x7mm_P0.5mm"
+		(property "Footprint" "SEM_Package_QFP:LQFP-48_7x7mm_P0.5mm"
 			(at 43.18 -47.244 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1454,7 +1454,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Package_SO:SOIC-16_3.9x9.9mm_P1.27mm"
+		(property "Footprint" "SEM_Package_SO:SOIC-16_3.9x9.9mm_P1.27mm"
 			(at 0.254 -43.688 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2335,7 +2335,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Package_SO:SOIC-16_3.9x9.9mm_P1.27mm"
+		(property "Footprint" "SEM_Package_SO:SOIC-16_3.9x9.9mm_P1.27mm"
 			(at 0.254 -43.688 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3166,7 +3166,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
+		(property "Footprint" "SEM_Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
 			(at -0.254 25.4 0)
 			(show_name no)
 			(do_not_autoplace no)

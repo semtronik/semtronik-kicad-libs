@@ -35,7 +35,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_0603_SideView"
+		(property "Footprint" "SEM_LED_SMD:LED_0603_SideView"
 			(at -0.508 6.35 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -236,7 +236,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_0603_SideView"
+		(property "Footprint" "SEM_LED_SMD:LED_0603_SideView"
 			(at -0.508 6.35 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -437,7 +437,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_0603_SideView"
+		(property "Footprint" "SEM_LED_SMD:LED_0603_SideView"
 			(at -0.508 6.35 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -638,7 +638,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:KA4040"
+		(property "Footprint" "SEM_LED_SMD:KA4040"
 			(at -0.508 6.35 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -850,7 +850,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:KA4040_CUSTOM"
+		(property "Footprint" "SEM_LED_SMD:KA4040_CUSTOM"
 			(at -0.508 6.35 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1062,7 +1062,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_0603_1608Metric"
+		(property "Footprint" "SEM_LED_SMD:LED_0603_1608Metric"
 			(at -0.508 6.35 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1263,7 +1263,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:KA4040"
+		(property "Footprint" "SEM_LED_SMD:KA4040"
 			(at -0.508 6.35 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1475,7 +1475,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:KA4040_CUSTOM"
+		(property "Footprint" "SEM_LED_SMD:KA4040_CUSTOM"
 			(at -0.508 6.35 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1687,7 +1687,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_0603_1608Metric"
+		(property "Footprint" "SEM_LED_SMD:LED_0603_1608Metric"
 			(at -0.508 6.35 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1888,7 +1888,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:KA4040"
+		(property "Footprint" "SEM_LED_SMD:KA4040"
 			(at -0.508 6.35 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2100,7 +2100,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:KA4040_CUSTOM"
+		(property "Footprint" "SEM_LED_SMD:KA4040_CUSTOM"
 			(at -0.508 6.35 0)
 			(show_name no)
 			(do_not_autoplace no)

@@ -34,7 +34,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Fuse:Fuse_1206_3216Metric"
+		(property "Footprint" "SEM_Fuse:Fuse_1206_3216Metric"
 			(at -12.446 -24.13 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -221,7 +221,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Fuse:Fuse_1206_3216Metric"
+		(property "Footprint" "SEM_Fuse:Fuse_1206_3216Metric"
 			(at -12.446 -24.13 0)
 			(show_name no)
 			(do_not_autoplace no)

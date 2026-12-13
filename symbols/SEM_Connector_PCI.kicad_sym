@@ -22,7 +22,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Connector_PCI:BUS_PCI_Express_Mini_Full_TE_1759513-1_9mm"
+		(property "Footprint" "SEM_Connector_PCI:BUS_PCI_Express_Mini_Full_TE_1759513-1_9mm"
 			(at 0 -42.164 0)
 			(effects
 				(font

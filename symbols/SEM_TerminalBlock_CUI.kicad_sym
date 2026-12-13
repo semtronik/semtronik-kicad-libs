@@ -27,7 +27,7 @@
 				(justify bottom)
 			)
 		)
-		(property "Footprint" "TerminalBlock_CUI:CUI_TBLH10-350-02BK"
+		(property "Footprint" "SEM_TerminalBlock_CUI:CUI_TBLH10-350-02BK"
 			(at 0.254 -16.51 0)
 			(effects
 				(font
@@ -151,7 +151,7 @@
 				(justify bottom)
 			)
 		)
-		(property "Footprint" "TerminalBlock_CUI:CUI_TBLH10-350-03BK"
+		(property "Footprint" "SEM_TerminalBlock_CUI:CUI_TBLH10-350-03BK"
 			(at 0 -19.304 0)
 			(effects
 				(font
@@ -291,7 +291,7 @@
 				(justify bottom)
 			)
 		)
-		(property "Footprint" "TerminalBlock_CUI:CUI_TBLH10-350-04BK"
+		(property "Footprint" "SEM_TerminalBlock_CUI:CUI_TBLH10-350-04BK"
 			(at 0 -25.908 0)
 			(effects
 				(font
@@ -521,7 +521,7 @@
 				(justify bottom)
 			)
 		)
-		(property "Footprint" "TerminalBlock_CUI:CUI_TBLH10-350-08BK"
+		(property "Footprint" "SEM_TerminalBlock_CUI:CUI_TBLH10-350-08BK"
 			(at 0 -26.67 0)
 			(effects
 				(font

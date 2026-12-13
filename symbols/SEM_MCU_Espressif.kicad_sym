@@ -1122,7 +1122,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Espressif:ESP32-S3-MINI-1"
+		(property "Footprint" "SEM_Espressif:ESP32-S3-MINI-1"
 			(at 0.254 -49.53 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2438,7 +2438,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Espressif:ESP32-S3-WROOM-1"
+		(property "Footprint" "SEM_Espressif:ESP32-S3-WROOM-1"
 			(at 0.254 -62.992 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3292,7 +3292,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Espressif:ESP32-S3-WROOM-1"
+		(property "Footprint" "SEM_Espressif:ESP32-S3-WROOM-1"
 			(at 2.54 -48.26 0)
 			(show_name no)
 			(do_not_autoplace no)

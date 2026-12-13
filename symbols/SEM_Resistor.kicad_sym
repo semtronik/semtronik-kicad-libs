@@ -34,7 +34,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "SEM_Resistor_SMD:R_0603_1608Metric"
 			(at 4.826 0 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -196,7 +196,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
+		(property "Footprint" "SEM_Resistor_SMD:R_0805_2012Metric"
 			(at 4.826 0 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -347,7 +347,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_1206_3216Metric"
+		(property "Footprint" "SEM_Resistor_SMD:R_1206_3216Metric"
 			(at 4.826 0 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -498,7 +498,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "SEM_Resistor_SMD:R_0603_1608Metric"
 			(at 4.826 0 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -649,7 +649,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "SEM_Resistor_SMD:R_0603_1608Metric"
 			(at 4.826 0 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -811,7 +811,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "SEM_Resistor_SMD:R_0603_1608Metric"
 			(at 4.826 0 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -962,7 +962,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "SEM_Resistor_SMD:R_0603_1608Metric"
 			(at 4.826 0 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1124,7 +1124,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "SEM_Resistor_SMD:R_0603_1608Metric"
 			(at 4.826 0 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1275,7 +1275,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "SEM_Resistor_SMD:R_0603_1608Metric"
 			(at 4.826 0 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1426,7 +1426,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "SEM_Resistor_SMD:R_0603_1608Metric"
 			(at 4.826 0 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1577,7 +1577,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "SEM_Resistor_SMD:R_0603_1608Metric"
 			(at 4.826 0 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1728,7 +1728,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "SEM_Resistor_SMD:R_0603_1608Metric"
 			(at 4.826 0 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1879,7 +1879,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "SEM_Resistor_SMD:R_0603_1608Metric"
 			(at 4.826 0 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2041,7 +2041,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "SEM_Resistor_SMD:R_0603_1608Metric"
 			(at 4.826 0 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2192,7 +2192,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "SEM_Resistor_SMD:R_0603_1608Metric"
 			(at 4.826 0 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2343,7 +2343,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "SEM_Resistor_SMD:R_0603_1608Metric"
 			(at 4.826 0 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2494,7 +2494,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "SEM_Resistor_SMD:R_0603_1608Metric"
 			(at 4.826 0 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2656,7 +2656,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "SEM_Resistor_SMD:R_0603_1608Metric"
 			(at 4.826 0 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2807,7 +2807,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "SEM_Resistor_SMD:R_0603_1608Metric"
 			(at 4.826 0 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2958,7 +2958,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "SEM_Resistor_SMD:R_0603_1608Metric"
 			(at 4.826 0 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3109,7 +3109,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "SEM_Resistor_SMD:R_0603_1608Metric"
 			(at 4.826 0 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3260,7 +3260,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "SEM_Resistor_SMD:R_0603_1608Metric"
 			(at 4.826 0 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3411,7 +3411,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "SEM_Resistor_SMD:R_0603_1608Metric"
 			(at 4.826 0 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3562,7 +3562,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "SEM_Resistor_SMD:R_0603_1608Metric"
 			(at 4.826 0 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3713,7 +3713,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "SEM_Resistor_SMD:R_0603_1608Metric"
 			(at 4.826 0 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3875,7 +3875,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "SEM_Resistor_SMD:R_0603_1608Metric"
 			(at 4.826 0 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4037,7 +4037,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "SEM_Resistor_SMD:R_0603_1608Metric"
 			(at 4.826 0 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4199,7 +4199,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "SEM_Resistor_SMD:R_0603_1608Metric"
 			(at 4.826 0 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4350,7 +4350,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "SEM_Resistor_SMD:R_0603_1608Metric"
 			(at 4.826 0 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4501,7 +4501,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "SEM_Resistor_SMD:R_0603_1608Metric"
 			(at 4.826 0 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4663,7 +4663,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "SEM_Resistor_SMD:R_0603_1608Metric"
 			(at 4.826 0 90)
 			(show_name no)
 			(do_not_autoplace no)

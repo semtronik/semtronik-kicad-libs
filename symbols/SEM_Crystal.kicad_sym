@@ -30,7 +30,7 @@
 				(justify left top)
 			)
 		)
-		(property "Footprint" "Crystal:ABM11W"
+		(property "Footprint" "SEM_Crystal:ABM11W"
 			(at 26.67 -94.92 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -207,7 +207,7 @@
 				(justify top)
 			)
 		)
-		(property "Footprint" "Crystal:ABM3"
+		(property "Footprint" "SEM_Crystal:ABM3"
 			(at 8.89 -96.19 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -396,7 +396,7 @@
 				(justify top)
 			)
 		)
-		(property "Footprint" "ABM3"
+		(property "Footprint" "SEM_Crystal:ABM3"
 			(at 8.89 -96.19 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -587,7 +587,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Crystal:Crystal_SMD_2012-2Pin_2.0x1.2mm"
+		(property "Footprint" "SEM_Crystal:Crystal_SMD_2012-2Pin_2.0x1.2mm"
 			(at 0.254 -12.954 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -782,7 +782,7 @@
 				(justify bottom)
 			)
 		)
-		(property "Footprint" "Crystal:AbraconASDDV"
+		(property "Footprint" "SEM_Crystal:AbraconASDDV"
 			(at 0.254 -7.112 0)
 			(show_name no)
 			(do_not_autoplace no)

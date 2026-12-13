@@ -35,7 +35,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Button_Switch_SMD:SW_SPST_EVQP7A"
+		(property "Footprint" "SEM_Button_Switch_SMD:SW_SPST_EVQP7A"
 			(at -0.254 -13.716 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -220,7 +220,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Button_Switch_SMD:Panasonic_EVQPUJ_EVQPUA"
+		(property "Footprint" "SEM_Button_Switch_SMD:Panasonic_EVQPUJ_EVQPUA"
 			(at -0.254 -13.716 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -405,7 +405,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Button_Switch_SMD:SW_SPST_KMR2"
+		(property "Footprint" "SEM_Button_Switch_SMD:SW_SPST_KMR2"
 			(at -0.254 -13.716 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -590,7 +590,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Button_Switch_SMD:SW_SPST_PTS647_Sx38"
+		(property "Footprint" "SEM_Button_Switch_SMD:SW_SPST_PTS647_Sx38"
 			(at -0.254 -13.716 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -773,7 +773,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Footprint" "Button_Switch_TH:SW_1825027-5"
+		(property "Footprint" "SEM_Button_Switch_TH:SW_1825027-5"
 			(at 0 -27.178 0)
 			(show_name no)
 			(do_not_autoplace no)

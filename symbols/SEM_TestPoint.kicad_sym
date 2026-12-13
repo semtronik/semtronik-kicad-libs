@@ -30,7 +30,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
+		(property "Footprint" "SEM_TestPoint:TestPoint_Pad_D1.0mm"
 			(at 0.254 -12.192 0)
 			(effects
 				(font
@@ -129,7 +129,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "TestPoint:TestPoint_THTPad_D1.0mm_Drill0.5mm"
+		(property "Footprint" "SEM_TestPoint:TestPoint_THTPad_D1.0mm_Drill0.5mm"
 			(at 0.254 -12.192 0)
 			(effects
 				(font

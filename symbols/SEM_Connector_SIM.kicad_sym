@@ -24,7 +24,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Connector_SIM:0475531001"
+		(property "Footprint" "SEM_Connector_SIM:0475531001"
 			(at 2.032 -29.972 0)
 			(effects
 				(font

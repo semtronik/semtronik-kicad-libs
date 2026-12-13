@@ -32,7 +32,7 @@
 				)
 			)
 		)
-		(property "Footprint" "RotaryEncoder:PEC11R-4XXXK-SXXXX"
+		(property "Footprint" "SEM_RotaryEncoder:PEC11R-4XXXK-SXXXX"
 			(at -3.81 4.064 0)
 			(show_name no)
 			(do_not_autoplace no)

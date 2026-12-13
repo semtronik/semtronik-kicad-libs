@@ -7,7 +7,7 @@ Semtronik hardware projects.
 
 ```
 symbols/       SEM_*.kicad_sym — one file per component category
-footprints/    *.pretty/
+footprints/    SEM_*.pretty/
 3dmodels/      *.3dshapes/
 ```
 

@@ -32,7 +32,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Connector_Coaxial:U.FL_Molex_MCRF_73412-0110_Vertical"
+		(property "Footprint" "SEM_Connector_Coaxial:U.FL_Molex_MCRF_73412-0110_Vertical"
 			(at 0 -17.018 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -236,7 +236,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Connector:Tag-Connect_TC2030-IDC-NL_2x03_P1.27mm_Vertical"
+		(property "Footprint" "SEM_Connector:Tag-Connect_TC2030-IDC-NL_2x03_P1.27mm_Vertical"
 			(at 1.524 -12.954 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -539,7 +539,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Connector:Tag-Connect_TC2050-IDC-NL_2x05_P1.27mm_Vertical_with_bottom_clip"
+		(property "Footprint" "SEM_Connector:Tag-Connect_TC2050-IDC-NL_2x05_P1.27mm_Vertical_with_bottom_clip"
 			(at 0 -16.256 0)
 			(show_name no)
 			(do_not_autoplace no)

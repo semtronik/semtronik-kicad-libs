@@ -30,7 +30,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Package_DFN_QFN:VQFN-16-1EP_3x3mm_P0.5mm_EP1.6x1.6mm_ThermalVias"
+		(property "Footprint" "SEM_Package_DFN_QFN:VQFN-16-1EP_3x3mm_P0.5mm_EP1.6x1.6mm_ThermalVias"
 			(at -28.194 -33.782 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -462,7 +462,7 @@
 				(justify top)
 			)
 		)
-		(property "Footprint" "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
+		(property "Footprint" "SEM_Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
 			(at -19.304 -24.892 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -708,7 +708,7 @@
 				(justify top)
 			)
 		)
-		(property "Footprint" "Package_DFN_QFN:TDFN-8-1EP_2x2mm_P0.5mm_EP0.8x1.2mm"
+		(property "Footprint" "SEM_Package_DFN_QFN:TDFN-8-1EP_2x2mm_P0.5mm_EP0.8x1.2mm"
 			(at -28.702 -26.162 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -972,7 +972,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Package_SO:TSSOP-16_4.4x5mm_P0.65mm"
+		(property "Footprint" "SEM_Package_SO:TSSOP-16_4.4x5mm_P0.65mm"
 			(at 0.254 -29.972 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1394,7 +1394,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_SO:TSSOP-24_4.4x7.8mm_P0.65mm"
+		(property "Footprint" "SEM_Package_SO:TSSOP-24_4.4x7.8mm_P0.65mm"
 			(at -0.254 -47.244 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1959,7 +1959,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
+		(property "Footprint" "SEM_Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2228,7 +2228,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Package_SO:SOIC-14_3.9x8.7mm_P1.27mm"
+		(property "Footprint" "SEM_Package_SO:SOIC-14_3.9x8.7mm_P1.27mm"
 			(at 0.254 -21.336 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2648,7 +2648,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Footprint" "Package_SO:TSSOP-16_4.4x5mm_P0.65mm"
+		(property "Footprint" "SEM_Package_SO:TSSOP-16_4.4x5mm_P0.65mm"
 			(at 0.254 -38.862 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3044,7 +3044,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Package_SO:TSSOP-14_4.4x5mm_P0.65mm"
+		(property "Footprint" "SEM_Package_SO:TSSOP-14_4.4x5mm_P0.65mm"
 			(at -0.508 -38.354 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3718,7 +3718,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Package_SO:TSSOP-16_4.4x5mm_P0.65mm"
+		(property "Footprint" "SEM_Package_SO:TSSOP-16_4.4x5mm_P0.65mm"
 			(at 0 -19.05 0)
 			(show_name no)
 			(do_not_autoplace no)

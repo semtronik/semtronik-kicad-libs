@@ -22,7 +22,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-23-5"
+		(property "Footprint" "SEM_Package_TO_SOT_SMD:SOT-23-5"
 			(at -0.508 -27.686 0)
 			(effects
 				(font
@@ -202,7 +202,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_TO_SOT_SMD:TSOT-23-5"
+		(property "Footprint" "SEM_Package_TO_SOT_SMD:TSOT-23-5"
 			(at 0 12.7 0)
 			(effects
 				(font
@@ -384,7 +384,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-223-3_TabPin2"
+		(property "Footprint" "SEM_Package_TO_SOT_SMD:SOT-223-3_TabPin2"
 			(at 0 -32.004 0)
 			(effects
 				(font

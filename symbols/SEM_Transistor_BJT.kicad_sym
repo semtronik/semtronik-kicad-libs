@@ -28,7 +28,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
+		(property "Footprint" "SEM_Package_TO_SOT_SMD:SOT-23"
 			(at -12.192 -17.272 0)
 			(effects
 				(font

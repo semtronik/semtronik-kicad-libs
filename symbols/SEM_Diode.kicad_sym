@@ -34,7 +34,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Diode_SMD:D_SOD-123"
+		(property "Footprint" "SEM_Diode_SMD:D_SOD-123"
 			(at -1.524 -5.08 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -221,7 +221,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Diode_SMD:D_SMA"
+		(property "Footprint" "SEM_Diode_SMD:D_SMA"
 			(at 0 -4.445 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -396,7 +396,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
+		(property "Footprint" "SEM_Package_TO_SOT_SMD:SOT-23"
 			(at -15.875 -18.669 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -756,7 +756,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-23-6"
+		(property "Footprint" "SEM_Package_TO_SOT_SMD:SOT-23-6"
 			(at -0.254 -21.336 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1193,7 +1193,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Diode_SMD:D_SOD-128"
+		(property "Footprint" "SEM_Diode_SMD:D_SOD-128"
 			(at 0 -4.445 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1366,7 +1366,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-143"
+		(property "Footprint" "SEM_Package_TO_SOT_SMD:SOT-143"
 			(at 0.254 -21.59 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1765,7 +1765,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Diode_SMD:D_SMA"
+		(property "Footprint" "SEM_Diode_SMD:D_SMA"
 			(at 0 -5.08 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1937,7 +1937,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-23-6"
+		(property "Footprint" "SEM_Package_TO_SOT_SMD:SOT-23-6"
 			(at 0 -29.972 0)
 			(show_name no)
 			(do_not_autoplace no)

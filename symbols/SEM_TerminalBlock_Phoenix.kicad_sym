@@ -24,7 +24,7 @@
 				(justify left top)
 			)
 		)
-		(property "Footprint" "TerminalBlock_Phoenix:PTSM-0-5-8-2-5-H-SMD_1771088"
+		(property "Footprint" "SEM_TerminalBlock_Phoenix:PTSM-0-5-8-2-5-H-SMD_1771088"
 			(at -0.254 -26.162 0)
 			(effects
 				(font

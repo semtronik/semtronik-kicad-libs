@@ -28,7 +28,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_SON:WSON-8-1EP_2x2mm_P0.5mm_EP0.9x1.6mm"
+		(property "Footprint" "SEM_Package_SON:WSON-8-1EP_2x2mm_P0.5mm_EP0.9x1.6mm"
 			(at -27.686 -30.988 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -311,7 +311,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Regulator:SPU03L05"
+		(property "Footprint" "SEM_Regulator:SPU03L05"
 			(at 0 -8.89 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -556,7 +556,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-23-6"
+		(property "Footprint" "SEM_Package_TO_SOT_SMD:SOT-23-6"
 			(at -16.256 -23.622 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -788,7 +788,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-23-5"
+		(property "Footprint" "SEM_Package_TO_SOT_SMD:SOT-23-5"
 			(at -13.97 -25.146 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -989,7 +989,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Regulator:Converter_DCDC_TRACO_TMA-05xxS_12xxS_Single_THT"
+		(property "Footprint" "SEM_Regulator:Converter_DCDC_TRACO_TMA-05xxS_12xxS_Single_THT"
 			(at 0 -8.89 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1231,7 +1231,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Package_SON:Texas_VSON-HR-8_1.5x2mm_P0.5mm"
+		(property "Footprint" "SEM_Package_SON:Texas_VSON-HR-8_1.5x2mm_P0.5mm"
 			(at -20.574 -25.908 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1491,7 +1491,7 @@
 				(justify left top)
 			)
 		)
-		(property "Footprint" "Regulator:VREG_TPS63802DLAR"
+		(property "Footprint" "SEM_Regulator:VREG_TPS63802DLAR"
 			(at 0 -24.892 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1783,7 +1783,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Footprint" "Package_DFN_QFN:VQFN-20"
+		(property "Footprint" "SEM_Package_DFN_QFN:VQFN-20"
 			(at -0.508 -40.64 0)
 			(show_name no)
 			(do_not_autoplace no)

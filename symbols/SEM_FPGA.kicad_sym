@@ -30,7 +30,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Footprint" "Package_BGA:FBGA484"
+		(property "Footprint" "SEM_Package_BGA:FBGA484"
 			(at 29.718 1.778 0)
 			(show_name no)
 			(do_not_autoplace no)

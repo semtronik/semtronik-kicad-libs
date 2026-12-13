@@ -22,7 +22,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Board:BRD-MIKROE-S"
+		(property "Footprint" "SEM_Board:BRD-MIKROE-S"
 			(at 0 0 0)
 			(effects
 				(font

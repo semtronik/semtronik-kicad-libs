@@ -28,7 +28,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Fiducial:Fiducial_1mm_Mask2mm"
+		(property "Footprint" "SEM_Fiducial:Fiducial_1mm_Mask2mm"
 			(at 0.508 -7.366 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -116,7 +116,7 @@
 				)
 			)
 		)
-		(property "Footprint" "MountingHole:MountingHole_2.7mm_M2.5"
+		(property "Footprint" "SEM_MountingHole:MountingHole_2.7mm_M2.5"
 			(at 0 -8.128 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -204,7 +204,7 @@
 				)
 			)
 		)
-		(property "Footprint" "MountingHole:MountingHole_3.2mm_M3"
+		(property "Footprint" "SEM_MountingHole:MountingHole_3.2mm_M3"
 			(at 0 -8.128 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -292,7 +292,7 @@
 				)
 			)
 		)
-		(property "Footprint" "MountingHole:MountingHole_3.5mm_M3"
+		(property "Footprint" "SEM_MountingHole:MountingHole_3.5mm_M3"
 			(at 0 -8.128 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -384,7 +384,7 @@
 				)
 			)
 		)
-		(property "Footprint" "MountingHole:WA-SMSI_9774070151"
+		(property "Footprint" "SEM_MountingHole:WA-SMSI_9774070151"
 			(at 0.254 -18.288 0)
 			(show_name no)
 			(do_not_autoplace no)

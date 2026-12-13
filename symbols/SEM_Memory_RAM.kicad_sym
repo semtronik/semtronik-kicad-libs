@@ -30,7 +30,7 @@
 				(justify bottom)
 			)
 		)
-		(property "Footprint" "Package_SO:TSOP-II-54_22.2x10.16mm_P0.8mm"
+		(property "Footprint" "SEM_Package_SO:TSOP-II-54_22.2x10.16mm_P0.8mm"
 			(at -2.032 -64.008 0)
 			(show_name no)
 			(do_not_autoplace no)

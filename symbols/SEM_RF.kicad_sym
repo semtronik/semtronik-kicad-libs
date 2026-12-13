@@ -31,7 +31,7 @@
 				)
 			)
 		)
-		(property "Footprint" "RF_Lora:LoRa-E5"
+		(property "Footprint" "SEM_RF_Lora:LoRa-E5"
 			(at 0 -36.068 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -649,7 +649,7 @@
 				(justify left top)
 			)
 		)
-		(property "Footprint" "RF_Cellular:MODULE_SIM7070G"
+		(property "Footprint" "SEM_RF_Cellular:MODULE_SIM7070G"
 			(at 0 -99.06 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1985,7 +1985,7 @@
 				(justify left top)
 			)
 		)
-		(property "Footprint" "RF_Lora:WioSX1262"
+		(property "Footprint" "SEM_RF_Lora:WioSX1262"
 			(at 26.67 -94.92 0)
 			(show_name no)
 			(do_not_autoplace no)

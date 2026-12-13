@@ -24,7 +24,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Package_SO:TSSOP-20_4.4x6.5mm_P0.65mm"
+		(property "Footprint" "SEM_Package_SO:TSSOP-20_4.4x6.5mm_P0.65mm"
 			(at 19.558 -48.006 0)
 			(effects
 				(font
@@ -576,7 +576,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Package_QFP:LQFP-32_7x7mm_P0.8mm"
+		(property "Footprint" "SEM_Package_QFP:LQFP-32_7x7mm_P0.8mm"
 			(at 15.24 -48.006 0)
 			(effects
 				(font

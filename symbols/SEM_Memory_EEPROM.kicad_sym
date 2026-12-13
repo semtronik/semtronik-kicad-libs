@@ -29,7 +29,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
+		(property "Footprint" "SEM_Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
 			(at 0.254 -27.686 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -281,7 +281,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-23-5"
+		(property "Footprint" "SEM_Package_TO_SOT_SMD:SOT-23-5"
 			(at 0.254 -22.606 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -491,7 +491,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-23-6"
+		(property "Footprint" "SEM_Package_TO_SOT_SMD:SOT-23-6"
 			(at -0.762 -13.462 0)
 			(show_name no)
 			(do_not_autoplace no)
